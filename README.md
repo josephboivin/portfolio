@@ -14,11 +14,12 @@ This repository contains my personal portfolio website showcasing projects I hav
 
 ## Projects featured
 
-- inovision.ca
-- basanerit.com
-- aquatech-bm.com
-- marinafortin.com
-- groupedelsol.com
+- [Inovision](https://inovision.ca)
+- [Basanerit](https://www.basanerit.com)
+- [Un coeur pour les autres](https://www.uncoeurpourlesautres.org)
+- [Aquatech BM](https://www.aquatech-bm.com/fr/)
+- [Marina Fortin](https://marinafortin.com)
+- [Groupe Delsol](https://groupedelsol.com)
 
 ## Status
 
